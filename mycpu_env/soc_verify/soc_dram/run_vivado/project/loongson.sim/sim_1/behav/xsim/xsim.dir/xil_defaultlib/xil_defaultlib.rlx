@@ -1,0 +1,20 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/alu.v,1774970988,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/BRIDGE/bridge_1x2.v,,alu,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/decoder_2_4.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/decoder_4_16.v,,decoder_2_4,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/decoder_4_16.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/decoder_5_32.v,,decoder_4_16,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/decoder_5_32.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/decoder_6_64.v,,decoder_5_32,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/decoder_6_64.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/mycpu_top.v,,decoder_6_64,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/mycpu_top.v,1774972157,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/regfile.v,,mycpu_top,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/regfile.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/soc_lite_top.v,,regfile,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/BRIDGE/bridge_1x2.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/CONFREG/confreg.v,,bridge_1x2,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/CONFREG/confreg.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/decoder_2_4.v,,confreg,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/soc_lite_top.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/testbench/mycpu_tb.v,,soc_lite_top,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/xilinx_ip/clk_pll/clk_pll.v,1774942645,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/xilinx_ip/data_ram/sim/data_ram.v,,clk_pll,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/xilinx_ip/clk_pll/clk_pll_clk_wiz.v,1774942644,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/xilinx_ip/clk_pll/clk_pll.v,,clk_pll_clk_wiz,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/xilinx_ip/data_ram/sim/data_ram.v,1774942660,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/xilinx_ip/inst_ram/sim/inst_ram.v,,data_ram,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/rtl/xilinx_ip/inst_ram/sim/inst_ram.v,1774942672,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/myCPU/alu.v,,inst_ram,,,../../../../loongson.ip_user_files/ipstatic,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/run_vivado/project/loongson.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/soc_verify/soc_dram/testbench/mycpu_tb.v,1774579037,verilog,,,,tb_top,,,../../../../loongson.ip_user_files/ipstatic,,,,,

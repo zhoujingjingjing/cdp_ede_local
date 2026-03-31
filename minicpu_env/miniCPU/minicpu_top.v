@@ -145,11 +145,11 @@ regfile u_regfile(
 
 
 /*...............分支br_unit...............*/
-assign br_offs   = {16{i16[15]},i16[15:0]}<<2;//在这里完成br_offs的生成？
+assign br_offs   = {{16{i16[15]}},i16[15:0]}<<2;//在这里完成br_offs的生成
 assign br_target = pc + br_offs;
 assign rj_eq_rd  = (rj_value == rkd_value);
 assign br_taken  = valid && inst_bne  && !rj_eq_rd;//本该放到4、控制信号生成:只有当指令有效、指令类型是bne、并且rj_value不等于rkd_value时，才进行分支跳转
-assign nextpc    = br_taken ? br_target : pc + 4;//在这里实现nextpc信号的生成
+assign nextpc    = br_taken ? br_target : pc + 4;//在这里实现nextpc的生成
 
 /*...............ALU......................*/
 assign imm      = {{20{i12[11]}},i12[11:0]};

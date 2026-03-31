@@ -1,0 +1,10 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/gettrace.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/src/BRIDGE/bridge_1x2.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/src/CONFREG/confreg.v,,bridge_1x2,,,,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/src/CONFREG/confreg.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/src/soc_lite_top.v,,confreg,,,,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/src/myCPU/SimpleLACoreWrapRAM.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/src/BRIDGE/bridge_1x2.v,,SimpleLACore;SimpleLACoreWrapRAM,,,,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/src/soc_lite_top.v,1774579037,verilog,,Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/src/tb_top.v,,soc_lite_top,,,,,,,,
+Z:/home/laobaigan/cdp_ede_local/mycpu_env/gettrace/src/tb_top.v,1774579037,verilog,,,,tb_top,,,,,,,,
